@@ -1,0 +1,12 @@
+install 
+
+broweser roouter main
+
+app file compoment  [import]
+
+inside routes take route
+
+rooute take two attribut  one is path and element
+
+take route tag and write *  in the path attribute
+
